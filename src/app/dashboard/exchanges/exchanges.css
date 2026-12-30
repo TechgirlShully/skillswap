@@ -1,0 +1,983 @@
+
+.ss-exchanges-page {
+  min-height: 100vh;
+  background: #f4f6f9;
+  color: #0b1f44;
+  padding: 38px 24px 80px;
+}
+
+.ss-exchanges-container {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.ss-exchanges-hero {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  min-height: 310px;
+  padding: 54px 58px;
+  border-radius: 26px;
+  background:
+    radial-gradient(
+      circle at 75% 20%,
+      rgba(0, 208, 132, 0.18),
+      transparent 35%
+    ),
+    linear-gradient(125deg, #07172f 0%, #0b1f44 65%, #15345a 100%);
+  color: #fff;
+}
+
+.ss-exchanges-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 680px;
+}
+
+.ss-exchanges-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #8cebc4;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.ss-exchanges-eyebrow-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #00d084;
+  box-shadow: 0 0 15px rgba(0, 208, 132, 0.7);
+}
+
+.ss-exchanges-hero h1 {
+  margin: 22px 0 14px;
+  color: #fff;
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.08;
+  font-weight: 850;
+  letter-spacing: -2px;
+}
+
+.ss-exchanges-hero h1 span {
+  color: #00d084;
+}
+
+.ss-exchanges-hero-content > p {
+  max-width: 570px;
+  margin: 0;
+  color: #c5d1e2;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.ss-exchanges-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-top: 28px;
+}
+
+.ss-exchanges-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 14px 20px;
+  border-radius: 12px;
+  background: #00d084;
+  color: #06213b;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.ss-exchanges-primary-btn:hover {
+  background: #21e49c;
+  transform: translateY(-2px);
+}
+
+.ss-exchanges-protection {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #c7d7e9;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ss-exchanges-protection svg {
+  color: #00d084;
+}
+
+.ss-exchanges-hero-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 290px;
+  height: 230px;
+  flex-shrink: 0;
+}
+
+.ss-exchanges-orbit {
+  position: absolute;
+  border: 1px solid rgba(0, 208, 132, 0.2);
+  border-radius: 50%;
+}
+
+.ss-orbit-one {
+  width: 220px;
+  height: 220px;
+}
+
+.ss-orbit-two {
+  width: 165px;
+  height: 165px;
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.ss-exchanges-hero-symbol {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 115px;
+  height: 115px;
+  border: 1px solid rgba(0, 208, 132, 0.35);
+  border-radius: 30px;
+  background: rgba(0, 208, 132, 0.1);
+  color: #00d084;
+  transform: rotate(-8deg);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.2);
+}
+
+.ss-exchanges-floating-card {
+  position: absolute;
+  right: -8px;
+  bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  background: #132c4c;
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.2);
+}
+
+.ss-floating-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: rgba(0, 208, 132, 0.14);
+  color: #00d084;
+}
+
+.ss-exchanges-floating-card strong,
+.ss-exchanges-floating-card span {
+  display: block;
+}
+
+.ss-exchanges-floating-card strong {
+  color: #fff;
+  font-size: 12px;
+}
+
+.ss-exchanges-floating-card span {
+  margin-top: 4px;
+  color: #aebed2;
+  font-size: 10px;
+}
+
+.ss-exchanges-error {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 22px 0;
+  padding: 16px 20px;
+  border: 1px solid #fecaca;
+  border-radius: 12px;
+  background: #fff1f2;
+  color: #991b1b;
+  font-size: 13px;
+}
+
+.ss-exchanges-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin: 28px 0 44px;
+}
+
+.ss-exchanges-stat {
+  padding: 24px;
+  border: 1px solid #e8edf3;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 6px 24px rgba(11, 31, 68, 0.035);
+}
+
+.ss-exchanges-stat-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ss-exchanges-stat-top > span {
+  color: #69778b;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.ss-stat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: #eef3f9;
+  color: #0b1f44;
+}
+
+.ss-stat-active .ss-stat-icon {
+  background: #e8f8f0;
+  color: #008b58;
+}
+
+.ss-stat-completed .ss-stat-icon {
+  background: #e8f8f0;
+  color: #008b58;
+}
+
+.ss-stat-disputed .ss-stat-icon {
+  background: #fff3e5;
+  color: #bd6b14;
+}
+
+.ss-exchanges-stat > strong {
+  display: block;
+  margin-top: 17px;
+  color: #0b1f44;
+  font-size: 36px;
+  font-weight: 850;
+  letter-spacing: -1px;
+}
+
+.ss-exchanges-stat > small {
+  display: block;
+  margin-top: 5px;
+  color: #8a96a8;
+  font-size: 11px;
+}
+
+.ss-exchanges-content {
+  padding: 0;
+}
+
+.ss-exchanges-section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.ss-section-eyebrow {
+  color: #00a86b;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.ss-exchanges-section-heading h2 {
+  margin: 10px 0 8px;
+  color: #0b1f44;
+  font-size: 29px;
+  font-weight: 850;
+  letter-spacing: -0.8px;
+}
+
+.ss-exchanges-section-heading p {
+  margin: 0;
+  color: #7c899b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.ss-exchanges-total-badge {
+  padding: 9px 14px;
+  border: 1px solid #dfe7ef;
+  border-radius: 10px;
+  background: #fff;
+  color: #0b1f44;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.ss-exchanges-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.ss-exchanges-filter-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ss-exchange-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 13px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #fff;
+  color: #66758a;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.ss-exchange-filter span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 21px;
+  height: 21px;
+  padding: 0 5px;
+  border-radius: 7px;
+  background: #f1f4f8;
+  color: #65748a;
+  font-size: 10px;
+}
+
+.ss-exchange-filter:hover {
+  border-color: #b8d9cc;
+  color: #0b1f44;
+}
+
+.ss-exchange-filter.active {
+  border-color: #0b1f44;
+  background: #0b1f44;
+  color: #fff;
+}
+
+.ss-exchange-filter.active span {
+  background: #00d084;
+  color: #06213b;
+}
+
+.ss-exchanges-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 245px;
+  padding: 12px 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 11px;
+  background: #fff;
+  color: #8996a8;
+}
+
+.ss-exchanges-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #0b1f44;
+  font-size: 12px;
+}
+
+.ss-exchanges-search input::placeholder {
+  color: #9ba6b5;
+}
+
+.ss-exchanges-card-list {
+  display: grid;
+  gap: 18px;
+}
+
+.ss-exchange-card {
+  padding: 24px 26px 0;
+  border: 1px solid #e5eaf1;
+  border-radius: 19px;
+  background: #fff;
+  box-shadow: 0 5px 22px rgba(11, 31, 68, 0.025);
+  transition: 0.2s ease;
+}
+
+.ss-exchange-card:hover {
+  border-color: #c7ded4;
+  box-shadow: 0 12px 30px rgba(11, 31, 68, 0.06);
+}
+
+.ss-exchange-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.ss-exchange-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 11px;
+  border-radius: 8px;
+  background: #eef3f9;
+  color: #53647a;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: capitalize;
+}
+
+.ss-status-active,
+.ss-status-pending {
+  background: #e7f9ef;
+  color: #078653;
+}
+
+.ss-status-completed {
+  background: #e5f8ed;
+  color: #087d4e;
+}
+
+.ss-status-disputed {
+  background: #fff2e3;
+  color: #b9670e;
+}
+
+.ss-status-cancelled {
+  background: #fff0f0;
+  color: #b42332;
+}
+
+.ss-exchange-created {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #8793a5;
+  font-size: 11px;
+}
+
+.ss-exchange-card-participant {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 22px 0;
+}
+
+.ss-exchange-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  border: 2px solid #e6f5ed;
+  border-radius: 16px;
+  background: #dff8eb;
+  color: #078653;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.ss-exchange-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ss-exchange-person-info {
+  min-width: 0;
+}
+
+.ss-exchange-person-info span,
+.ss-exchange-person-info strong,
+.ss-exchange-person-info small {
+  display: block;
+}
+
+.ss-exchange-person-label {
+  margin-bottom: 5px;
+  color: #8a97a9;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.ss-exchange-person-info strong {
+  overflow: hidden;
+  color: #0b1f44;
+  font-size: 15px;
+  font-weight: 800;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ss-exchange-person-info small {
+  margin-top: 4px;
+  color: #8793a5;
+  font-size: 11px;
+}
+
+.ss-exchange-method {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+  padding: 10px 13px;
+  border: 1px solid #e1e8f0;
+  border-radius: 10px;
+  color: #53647a;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.ss-exchange-method svg {
+  color: #00a86b;
+}
+
+.ss-exchange-trade {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 40px minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  border: 1px solid #e8edf3;
+  border-radius: 14px;
+  background: #f8fafc;
+}
+
+.ss-exchange-trade-item {
+  min-width: 0;
+}
+
+.ss-exchange-trade-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #7e8b9e;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+}
+
+.ss-trade-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.ss-trade-green {
+  background: #00d084;
+}
+
+.ss-trade-navy {
+  background: #0b1f44;
+}
+
+.ss-exchange-trade-item p {
+  margin: 12px 0 0;
+  color: #253a57;
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.ss-exchange-trade-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid #dbe5ed;
+  border-radius: 12px;
+  background: #fff;
+  color: #00a86b;
+}
+
+.ss-exchange-value-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 17px;
+}
+
+.ss-exchange-value {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 11px;
+  border-radius: 8px;
+  background: #edf8f2;
+  color: #087d4e;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.ss-exchange-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-top: 22px;
+  padding: 18px 0;
+  border-top: 1px solid #edf1f5;
+}
+
+.ss-exchange-deadline {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: #8491a3;
+  font-size: 11px;
+}
+
+.ss-exchange-deadline svg {
+  color: #00a86b;
+}
+
+.ss-exchange-deadline strong {
+  color: #0b1f44;
+  font-size: 11px;
+}
+
+.ss-exchange-open-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 11px 15px;
+  border: 1px solid #0b1f44;
+  border-radius: 10px;
+  background: #0b1f44;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.ss-exchange-open-btn:hover {
+  border-color: #00d084;
+  background: #00d084;
+  color: #06213b;
+}
+
+.ss-exchanges-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 65px 24px;
+  border: 1px dashed #d5e0e9;
+  border-radius: 20px;
+  background: #fff;
+  text-align: center;
+}
+
+.ss-exchanges-empty-symbol {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 76px;
+  border: 1px solid #d8f3e5;
+  border-radius: 24px;
+  background: #edfaf3;
+  color: #00a86b;
+}
+
+.ss-exchanges-empty h3 {
+  margin: 23px 0 10px;
+  color: #0b1f44;
+  font-size: 22px;
+  font-weight: 850;
+}
+
+.ss-exchanges-empty p {
+  max-width: 470px;
+  margin: 0 0 24px;
+  color: #8290a3;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.ss-exchanges-footer {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-top: 35px;
+  padding: 22px 24px;
+  border: 1px solid #dcece4;
+  border-radius: 16px;
+  background: #eff9f3;
+}
+
+.ss-exchanges-footer-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: #d9f4e6;
+  color: #078653;
+}
+
+.ss-exchanges-footer strong {
+  display: block;
+  color: #0b1f44;
+  font-size: 12px;
+  font-weight: 850;
+}
+
+.ss-exchanges-footer p {
+  margin: 6px 0 0;
+  color: #6f8290;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.ss-exchanges-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 65vh;
+  text-align: center;
+}
+
+.ss-exchanges-loading h2 {
+  margin: 20px 0 8px;
+  color: #0b1f44;
+  font-size: 22px;
+}
+
+.ss-exchanges-loading p {
+  margin: 0;
+  color: #8290a3;
+  font-size: 13px;
+}
+
+.ss-exchange-spinner {
+  color: #00a86b;
+  animation: ss-exchange-spin 1s linear infinite;
+}
+
+@keyframes ss-exchange-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 1000px) {
+  .ss-exchanges-hero {
+    padding: 42px;
+  }
+
+  .ss-exchanges-hero-visual {
+    width: 230px;
+  }
+
+  .ss-exchanges-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ss-exchanges-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .ss-exchanges-search {
+    width: 100%;
+  }
+}
+
+@media (max-width: 700px) {
+  .ss-exchanges-page {
+    padding: 22px 15px 55px;
+  }
+
+  .ss-exchanges-hero {
+    min-height: auto;
+    padding: 35px 26px;
+    border-radius: 20px;
+  }
+
+  .ss-exchanges-hero-visual {
+    display: none;
+  }
+
+  .ss-exchanges-hero h1 {
+    font-size: 39px;
+    letter-spacing: -1.5px;
+  }
+
+  .ss-exchanges-hero-content > p {
+    font-size: 13px;
+  }
+
+  .ss-exchanges-hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .ss-exchanges-stats {
+    gap: 12px;
+    margin: 22px 0 36px;
+  }
+
+  .ss-exchanges-stat {
+    padding: 18px;
+    border-radius: 15px;
+  }
+
+  .ss-exchanges-stat-top > span {
+    font-size: 11px;
+  }
+
+  .ss-stat-icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .ss-exchanges-stat > strong {
+    font-size: 30px;
+  }
+
+  .ss-exchanges-stat > small {
+    font-size: 10px;
+    line-height: 1.5;
+  }
+
+  .ss-exchanges-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .ss-exchanges-section-heading h2 {
+    font-size: 25px;
+  }
+
+  .ss-exchanges-filter-list {
+    width: 100%;
+    gap: 7px;
+  }
+
+  .ss-exchange-filter {
+    padding: 9px 10px;
+    font-size: 11px;
+  }
+
+  .ss-exchange-card {
+    padding: 19px 17px 0;
+    border-radius: 16px;
+  }
+
+  .ss-exchange-card-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .ss-exchange-card-participant {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .ss-exchange-avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 13px;
+  }
+
+  .ss-exchange-person-info strong {
+    font-size: 13px;
+  }
+
+  .ss-exchange-method {
+    margin-left: 0;
+    font-size: 10px;
+  }
+
+  .ss-exchange-trade {
+    grid-template-columns: 1fr;
+    gap: 13px;
+    padding: 15px;
+  }
+
+  .ss-exchange-trade-divider {
+    width: 30px;
+    height: 30px;
+    transform: rotate(90deg);
+  }
+
+  .ss-exchange-trade-item p {
+    font-size: 12px;
+  }
+
+  .ss-exchange-card-footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .ss-exchange-open-btn {
+    width: 100%;
+  }
+
+  .ss-exchanges-empty {
+    padding: 48px 20px;
+  }
+
+  .ss-exchanges-empty h3 {
+    font-size: 19px;
+  }
+
+  .ss-exchanges-footer {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 390px) {
+  .ss-exchanges-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .ss-exchanges-hero h1 {
+    font-size: 34px;
+  }
+
+  .ss-exchange-filter {
+    gap: 6px;
+    padding: 8px;
+  }
+}

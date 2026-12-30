@@ -1,0 +1,941 @@
+
+/* =========================================
+   SKILLSWAP — PREMIUM EDIT SERVICE
+========================================= */
+
+.ss-edit-page {
+  min-height: 100vh;
+  padding: 42px 24px 90px;
+  background:
+    radial-gradient(circle at 82% 5%, rgba(0, 208, 132, 0.07), transparent 24%),
+    #f4f6f8;
+  color: #0b1f44;
+}
+
+.ss-edit-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.ss-edit-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 32px;
+  color: #65738a;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.ss-edit-back:hover {
+  color: #00a86b;
+}
+
+.ss-edit-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  position: relative;
+  overflow: hidden;
+  padding: 42px 50px;
+  margin-bottom: 35px;
+  border-radius: 25px;
+  background: linear-gradient(120deg, #0b1f44 0%, #102d59 62%, #16436a 100%);
+  color: #fff;
+  box-shadow: 0 18px 45px rgba(11, 31, 68, 0.12);
+}
+
+.ss-edit-hero-copy {
+  max-width: 620px;
+  position: relative;
+  z-index: 2;
+}
+
+.ss-edit-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #00d084;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.ss-edit-hero h1 {
+  margin: 20px 0 15px;
+  font-size: clamp(34px, 4vw, 52px);
+  line-height: 1.12;
+  letter-spacing: -2px;
+  font-weight: 850;
+}
+
+.ss-edit-hero h1 span {
+  color: #00d084;
+}
+
+.ss-edit-hero-copy > p {
+  max-width: 540px;
+  margin: 0;
+  color: #c4d1e3;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.ss-edit-hero-art {
+  width: 235px;
+  min-width: 235px;
+  height: 225px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ss-edit-art-glow {
+  position: absolute;
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  background: rgba(0, 208, 132, 0.19);
+  filter: blur(35px);
+}
+
+.ss-edit-art-card {
+  position: relative;
+  z-index: 2;
+  width: 180px;
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.09);
+  backdrop-filter: blur(12px);
+  transform: rotate(4deg);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.16);
+}
+
+.ss-edit-art-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 21px;
+  border-radius: 13px;
+  background: #00d084;
+  color: #0b1f44;
+}
+
+.ss-edit-art-card > span {
+  display: block;
+  color: #00d084;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+.ss-edit-art-card > strong {
+  display: block;
+  margin-top: 7px;
+  font-size: 20px;
+  letter-spacing: -0.6px;
+}
+
+.ss-edit-art-card > small {
+  display: block;
+  margin-top: 4px;
+  color: #c4d1e3;
+  font-size: 11px;
+}
+
+.ss-edit-art-line {
+  height: 1px;
+  margin: 19px 0 13px;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.ss-edit-art-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #d4deeb;
+}
+
+.ss-edit-art-footer span {
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.ss-edit-art-footer svg {
+  color: #00d084;
+}
+
+.ss-edit-art-orbit {
+  position: absolute;
+  border: 1px solid rgba(0, 208, 132, 0.24);
+  border-radius: 50%;
+}
+
+.ss-edit-orbit-one {
+  width: 220px;
+  height: 220px;
+}
+
+.ss-edit-orbit-two {
+  width: 260px;
+  height: 260px;
+}
+
+.ss-edit-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 285px;
+  align-items: start;
+  gap: 28px;
+}
+
+.ss-edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  min-width: 0;
+}
+
+.ss-edit-section {
+  padding: 32px;
+  border: 1px solid #e7ebf0;
+  border-radius: 21px;
+  background: #fff;
+  box-shadow: 0 8px 25px rgba(11, 31, 68, 0.035);
+}
+
+.ss-edit-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 25px;
+  margin-bottom: 27px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.ss-edit-section-icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  background: #e8fbf3;
+  color: #00a86b;
+}
+
+.ss-edit-section-heading h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.6px;
+}
+
+.ss-edit-section-heading p {
+  margin: 0;
+  color: #7a8799;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.ss-edit-step {
+  margin-left: auto;
+  color: #c9d2de;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.ss-edit-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+}
+
+.ss-edit-field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.ss-edit-field label,
+.ss-edit-price-panel > label {
+  color: #243755;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.ss-edit-field input,
+.ss-edit-field select,
+.ss-edit-field textarea,
+.ss-edit-price-input input {
+  width: 100%;
+  min-width: 0;
+  padding: 14px 16px;
+  border: 1px solid #dce3eb;
+  border-radius: 11px;
+  outline: none;
+  background: #fbfcfd;
+  color: #0b1f44;
+  font: inherit;
+  font-size: 14px;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.ss-edit-field input,
+.ss-edit-field select {
+  min-height: 49px;
+}
+
+.ss-edit-field textarea {
+  resize: vertical;
+  min-height: 120px;
+  line-height: 1.7;
+}
+
+.ss-edit-field input:focus,
+.ss-edit-field select:focus,
+.ss-edit-field textarea:focus,
+.ss-edit-price-input input:focus {
+  border-color: #00bd78;
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(0, 208, 132, 0.09);
+}
+
+.ss-edit-field input::placeholder,
+.ss-edit-field textarea::placeholder,
+.ss-edit-price-input input::placeholder {
+  color: #a5afbd;
+}
+
+.ss-edit-field > small {
+  color: #8793a4;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.ss-edit-character-count {
+  align-self: flex-end;
+  color: #8c98a8;
+  font-size: 11px;
+}
+
+.ss-edit-delivery-options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.ss-edit-delivery-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  min-height: 145px;
+  padding: 18px;
+  border: 1px solid #e1e7ee;
+  border-radius: 14px;
+  background: #fff;
+  color: #0b1f44;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.ss-edit-delivery-card:hover {
+  border-color: #9ce8c9;
+  transform: translateY(-2px);
+}
+
+.ss-edit-delivery-card.selected {
+  border-color: #00bd78;
+  background: #f0fcf7;
+  box-shadow: 0 0 0 2px rgba(0, 208, 132, 0.07);
+}
+
+.ss-edit-delivery-icon {
+  display: grid;
+  place-items: center;
+  width: 37px;
+  height: 37px;
+  border-radius: 11px;
+  background: #edf2f8;
+  color: #536784;
+}
+
+.ss-edit-delivery-card.selected .ss-edit-delivery-icon {
+  background: #d8f8e9;
+  color: #00a86b;
+}
+
+.ss-edit-delivery-card strong {
+  font-size: 14px;
+}
+
+.ss-edit-delivery-card small {
+  color: #8290a2;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.ss-edit-delivery-check {
+  position: absolute;
+  top: 13px;
+  right: 13px;
+  color: #00a86b;
+}
+
+.ss-edit-location-panel {
+  padding: 20px;
+  border: 1px solid #e1f2e9;
+  border-radius: 14px;
+  background: #f7fcf9;
+}
+
+.ss-edit-location-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 18px;
+  color: #00a86b;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.ss-edit-location-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.ss-edit-location-grid .ss-edit-field:last-child {
+  grid-column: 1 / -1;
+}
+
+.ss-edit-method-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ss-edit-method-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 17px;
+  border: 1px solid #e1e7ee;
+  border-radius: 14px;
+  background: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.ss-edit-method-card:hover {
+  border-color: #a6e9ce;
+}
+
+.ss-edit-method-card.selected {
+  border-color: #00bd78;
+  background: #f5fcf8;
+}
+
+.ss-edit-method-card > input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.ss-edit-method-icon {
+  display: grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  border-radius: 13px;
+  background: #edf2f8;
+  color: #536784;
+}
+
+.ss-edit-method-card.selected .ss-edit-method-icon {
+  background: #d8f8e9;
+  color: #00a86b;
+}
+
+.ss-edit-method-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+}
+
+.ss-edit-method-copy strong {
+  color: #152b4c;
+  font-size: 14px;
+}
+
+.ss-edit-method-copy small {
+  color: #8290a2;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.ss-edit-method-check {
+  display: grid;
+  place-items: center;
+  color: #00a86b;
+}
+
+.ss-edit-price-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #dcefe5;
+  border-radius: 15px;
+  background: #f6fcf8;
+}
+
+.ss-edit-price-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 5px;
+  color: #00a86b;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.ss-edit-price-input {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border: 1px solid #dce3eb;
+  border-radius: 11px;
+  background: #fff;
+}
+
+.ss-edit-price-input > span {
+  padding-left: 16px;
+  color: #00a86b;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.ss-edit-price-input input {
+  border: 0;
+  box-shadow: none !important;
+  background: transparent;
+}
+
+.ss-edit-price-panel > small {
+  color: #8290a2;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.ss-edit-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 15px 17px;
+  border-radius: 12px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.ss-edit-alert-error {
+  border: 1px solid #ffd9d9;
+  background: #fff5f5;
+  color: #b42318;
+}
+
+.ss-edit-alert-success {
+  border: 1px solid #c7f0dc;
+  background: #effcf5;
+  color: #087443;
+}
+
+.ss-edit-alert svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.ss-edit-form-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 14px;
+  padding: 22px 27px;
+  border: 1px solid #e7ebf0;
+  border-radius: 17px;
+  background: #fff;
+}
+
+.ss-edit-cancel-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 23px;
+  border: 1px solid #dce3eb;
+  border-radius: 11px;
+  color: #5b6a80;
+  font-size: 13px;
+  font-weight: 750;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.ss-edit-cancel-btn:hover {
+  border-color: #aebaca;
+  background: #f7f9fb;
+}
+
+.ss-edit-save-btn,
+.ss-edit-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 11px;
+  background: #00d084;
+  color: #082b20;
+  font-size: 13px;
+  font-weight: 850;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.ss-edit-save-btn:hover,
+.ss-edit-primary-btn:hover {
+  background: #00bd78;
+  transform: translateY(-1px);
+  box-shadow: 0 7px 18px rgba(0, 208, 132, 0.18);
+}
+
+.ss-edit-save-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.ss-edit-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: sticky;
+  top: 25px;
+}
+
+.ss-edit-tip-card {
+  position: relative;
+  overflow: hidden;
+  padding: 26px;
+  border-radius: 19px;
+  background: linear-gradient(145deg, #0b1f44, #14375e);
+  color: #fff;
+}
+
+.ss-edit-tip-card::after {
+  content: "";
+  position: absolute;
+  right: -65px;
+  top: -65px;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 208, 132, 0.2);
+  box-shadow:
+    0 0 0 25px rgba(0, 208, 132, 0.04),
+    0 0 0 50px rgba(0, 208, 132, 0.025);
+}
+
+.ss-edit-tip-icon {
+  display: grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  margin-bottom: 20px;
+  border-radius: 13px;
+  background: #00d084;
+  color: #0b1f44;
+}
+
+.ss-edit-tip-label {
+  color: #00d084;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 1.6px;
+}
+
+.ss-edit-tip-card h3 {
+  position: relative;
+  z-index: 1;
+  margin: 12px 0;
+  font-size: 22px;
+  line-height: 1.35;
+  letter-spacing: -0.6px;
+}
+
+.ss-edit-tip-card > p {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: #c5d2e3;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.ss-edit-tip-divider {
+  height: 1px;
+  margin: 23px 0 17px;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.ss-edit-tip-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  color: #c5d2e3;
+}
+
+.ss-edit-tip-bottom strong {
+  color: #00d084;
+}
+
+.ss-edit-checklist-card {
+  padding: 24px;
+  border: 1px solid #e7ebf0;
+  border-radius: 18px;
+  background: #fff;
+}
+
+.ss-edit-checklist-card h3 {
+  margin: 0 0 7px;
+  color: #0b1f44;
+  font-size: 16px;
+  font-weight: 850;
+}
+
+.ss-edit-checklist-card > p {
+  margin: 0 0 21px;
+  color: #8290a2;
+  font-size: 12px;
+}
+
+.ss-edit-checklist-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 0;
+  border-top: 1px solid #f0f2f5;
+  color: #53647b;
+  font-size: 12px;
+}
+
+.ss-edit-checklist-item svg {
+  flex-shrink: 0;
+  color: #00bd78;
+}
+
+.ss-edit-loading {
+  min-height: 65vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 30px;
+  background: #f4f6f8;
+  color: #0b1f44;
+  text-align: center;
+}
+
+.ss-edit-loading-icon {
+  display: grid;
+  place-items: center;
+  width: 62px;
+  height: 62px;
+  margin-bottom: 8px;
+  border-radius: 18px;
+  background: #e2f9ef;
+  color: #00a86b;
+}
+
+.ss-edit-loading h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 850;
+}
+
+.ss-edit-loading p {
+  margin: 0;
+  color: #748197;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.ss-edit-loading .ss-edit-primary-btn {
+  margin-top: 12px;
+}
+
+.ss-edit-spin {
+  animation: ss-edit-spin-animation 1s linear infinite;
+}
+
+@keyframes ss-edit-spin-animation {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .ss-edit-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ss-edit-sidebar {
+    position: static;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ss-edit-hero {
+    padding: 36px;
+  }
+}
+
+@media (max-width: 700px) {
+  .ss-edit-page {
+    padding: 25px 15px 60px;
+  }
+
+  .ss-edit-hero {
+    padding: 29px 25px;
+    border-radius: 20px;
+  }
+
+  .ss-edit-hero-art {
+    display: none;
+  }
+
+  .ss-edit-hero h1 {
+    font-size: 35px;
+    letter-spacing: -1.5px;
+  }
+
+  .ss-edit-hero-copy > p {
+    font-size: 13px;
+  }
+
+  .ss-edit-section {
+    padding: 23px 19px;
+    border-radius: 17px;
+  }
+
+  .ss-edit-section-heading {
+    gap: 11px;
+  }
+
+  .ss-edit-section-heading h2 {
+    font-size: 17px;
+  }
+
+  .ss-edit-section-heading p {
+    font-size: 11px;
+  }
+
+  .ss-edit-section-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .ss-edit-delivery-options {
+    grid-template-columns: 1fr;
+  }
+
+  .ss-edit-delivery-card {
+    min-height: auto;
+    display: grid;
+    grid-template-columns: 40px 1fr auto;
+    align-items: center;
+    gap: 7px 12px;
+    padding: 14px;
+  }
+
+  .ss-edit-delivery-icon {
+    grid-row: span 2;
+  }
+
+  .ss-edit-delivery-card strong {
+    align-self: end;
+  }
+
+  .ss-edit-delivery-card small {
+    grid-column: 2;
+    align-self: start;
+  }
+
+  .ss-edit-delivery-check {
+    grid-column: 3;
+    grid-row: 1 / 3;
+  }
+
+  .ss-edit-location-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ss-edit-location-grid .ss-edit-field:last-child {
+    grid-column: auto;
+  }
+
+  .ss-edit-sidebar {
+    grid-template-columns: 1fr;
+  }
+
+  .ss-edit-form-footer {
+    padding: 17px;
+    gap: 10px;
+  }
+
+  .ss-edit-cancel-btn,
+  .ss-edit-save-btn {
+    flex: 1;
+    padding: 0 12px;
+  }
+
+  .ss-edit-method-card {
+    padding: 13px;
+    gap: 11px;
+  }
+
+  .ss-edit-method-copy strong {
+    font-size: 12px;
+  }
+
+  .ss-edit-method-copy small {
+    font-size: 11px;
+  }
+}

@@ -1,0 +1,342 @@
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid #e8edf1;
+  backdrop-filter: blur(16px);
+}
+
+.navbarInner {
+  width: min(1240px, calc(100% - 64px));
+  min-height: 82px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  width: fit-content;
+  color: #0b1f44;
+  text-decoration: none;
+}
+
+.brandMark {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #00d084;
+  color: #0b1f44;
+}
+
+.brandName {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.brandName span {
+  color: #00a96c;
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-self: center;
+  gap: 36px;
+}
+
+.navLinks a,
+.loginLink {
+  color: #526078;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.navLinks a:hover,
+.loginLink:hover {
+  color: #00a96c;
+}
+
+.navActions {
+  display: flex;
+  align-items: center;
+  justify-self: end;
+  gap: 22px;
+}
+
+.navLoading {
+  color: #718096;
+  font-size: 13px;
+}
+
+.dashboardLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #0b1f44;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.dashboardLink:hover {
+  color: #00a96c;
+}
+
+.joinButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 18px;
+  border-radius: 9px;
+  background: #0b1f44;
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.joinButton:hover {
+  background: #123467;
+  transform: translateY(-1px);
+}
+
+.accountMenu {
+  position: relative;
+}
+
+.accountMenu summary {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  cursor: pointer;
+  list-style: none;
+  color: #0b1f44;
+}
+
+.accountMenu summary::-webkit-details-marker {
+  display: none;
+}
+
+.accountAvatar {
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e8f8f1;
+  color: #087c53;
+}
+
+.accountName {
+  max-width: 125px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.accountChevron {
+  color: #718096;
+  transition: transform 0.2s ease;
+}
+
+.accountMenu[open] .accountChevron {
+  transform: rotate(180deg);
+}
+
+.accountDropdown {
+  position: absolute;
+  top: calc(100% + 17px);
+  right: 0;
+  width: 245px;
+  padding: 10px;
+  border: 1px solid #e8edf1;
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: 0 16px 45px rgba(11, 31, 68, 0.13);
+}
+
+.dropdownHeading {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 12px 10px 14px;
+}
+
+.dropdownLabel {
+  color: #8a96a8;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+}
+
+.dropdownUser {
+  overflow: hidden;
+  color: #0b1f44;
+  font-size: 13px;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.accountDropdown a,
+.accountDropdown button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #526078;
+  text-align: left;
+  text-decoration: none;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.accountDropdown a:hover,
+.accountDropdown button:hover {
+  background: #f3f8f6;
+  color: #087c53;
+}
+
+.dropdownArrow {
+  margin-left: auto;
+  color: #9aa5b4;
+}
+
+.dropdownDivider,
+.mobileDivider {
+  height: 1px;
+  margin: 7px 0;
+  background: #e8edf1;
+}
+
+.accountDropdown button:disabled,
+.mobilePanel button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.mobileToggle {
+  display: none;
+  width: 42px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e8edf1;
+  border-radius: 9px;
+  background: #fff;
+  color: #0b1f44;
+  cursor: pointer;
+}
+
+.mobilePanel {
+  display: none;
+}
+
+.mobilePanel nav {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.mobilePanel a,
+.mobilePanel button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 12px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #34445e;
+  text-align: left;
+  text-decoration: none;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.mobilePanel a:hover,
+.mobilePanel button:hover {
+  background: #f3f8f6;
+  color: #087c53;
+}
+
+.mobileJoin {
+  background: #0b1f44 !important;
+  color: #fff !important;
+}
+
+@media (max-width: 900px) {
+  .navbarInner {
+    width: calc(100% - 40px);
+  }
+
+  .navLinks {
+    gap: 20px;
+  }
+
+  .navActions {
+    gap: 14px;
+  }
+
+  .accountName {
+    max-width: 90px;
+  }
+}
+
+@media (max-width: 700px) {
+  .navbarInner {
+    min-height: 72px;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .navLinks,
+  .navActions {
+    display: none;
+  }
+
+  .mobileToggle {
+    display: flex;
+  }
+
+  .mobilePanel {
+    display: block;
+    padding: 8px 20px 18px;
+    border-top: 1px solid #e8edf1;
+    background: #fff;
+  }
+}
+
+@media (max-width: 380px) {
+  .navbarInner {
+    width: calc(100% - 28px);
+  }
+
+  .brandName {
+    font-size: 20px;
+  }
+}
