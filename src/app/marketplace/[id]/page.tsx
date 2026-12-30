@@ -1,4 +1,4 @@
-
+import { Suspense } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import ContactProviderButton from "@/components/contact-provider-button";
@@ -24,7 +24,7 @@ type Props = {
   params: Promise<{ id: string }>;
 };
 
-export default async function ServiceDetailsPage({ params }: Props) {
+ async function ServiceDetailsContent({ params }: Props) {
   const { id } = await params;
   const supabase = await createClient();
 
@@ -424,3 +424,10 @@ export default async function ServiceDetailsPage({ params }: Props) {
   );
 }
 
+export default function ServiceDetailsPage({ params }: Props) {
+  return (
+    <Suspense fallback={<main style={{ padding: "40px" }}>Loading service details...</main>}>
+      <ServiceDetailsContent params={params} />
+    </Suspense>
+  );
+}
