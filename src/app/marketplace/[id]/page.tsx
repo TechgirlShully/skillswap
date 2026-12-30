@@ -18,6 +18,7 @@ import {
   Clock3,
 } from "lucide-react";
 import { createClient } from "@/lib/supabase/server";
+export const instant = false;
 
 type Props = {
   params: Promise<{ id: string }>;
